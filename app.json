@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "GymTracker",
+    "slug": "gymtracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "gymtracker",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "bundleIdentifier": "com.example.gymtracker",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.example.gymtracker",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-sqlite",
+      "expo-keep-awake"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "dummy-project-id"
+      },
+      "spotifyClientId": "YOUR_SPOTIFY_CLIENT_ID",
+      "spotifyRedirectUri": "gymtracker://redirect"
+    }
+  }
+}
